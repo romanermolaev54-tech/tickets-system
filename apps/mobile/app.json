@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Заявки на объектах",
+    "slug": "facility-tickets",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "tickets",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#2563eb"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tickets.facility"
+    },
+    "android": {
+      "package": "com.tickets.facility",
+      "adaptiveIcon": {
+        "backgroundColor": "#2563eb"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Приложению нужен доступ к фото для загрузки вложений",
+          "cameraPermission": "Приложению нужен доступ к камере для создания фото"
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#2563eb"
+        }
+      ],
+      [
+        "expo-document-picker",
+        {
+          "iCloudContainerEnvironment": "Production"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
